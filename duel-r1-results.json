@@ -1,0 +1,59 @@
+{
+ "AvB": {
+  "a": "A",
+  "b": "B",
+  "score_a": 0.3,
+  "score_b": 0.7,
+  "winner": "B",
+  "calls": [
+   [
+    "AB",
+    null,
+    null
+   ],
+   [
+    "BA",
+    "A",
+    4
+   ]
+  ]
+ },
+ "DvE": {
+  "a": "D",
+  "b": "E",
+  "score_a": 0.15,
+  "score_b": 0.85,
+  "winner": "E",
+  "calls": [
+   [
+    "AB",
+    "B",
+    4
+   ],
+   [
+    "BA",
+    "A",
+    3
+   ]
+  ]
+ },
+ "GvI": {
+  "a": "G",
+  "b": "I",
+  "score_a": 0.5,
+  "score_b": 0.5,
+  "winner": "tie",
+  "calls": [
+   [
+    "AB",
+    "B",
+    3
+   ],
+   [
+    "BA",
+    "B",
+    3
+   ]
+  ]
+ }
+}
